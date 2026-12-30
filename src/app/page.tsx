@@ -1,4 +1,4 @@
-@'
+
 "use client";
 
 import { useMemo, useState } from "react";
@@ -231,4 +231,3 @@ export default function Home() {
     </main>
   );
 }
-'@ | Set-Content -Path .\src\app\page.tsx -Encoding utf8
