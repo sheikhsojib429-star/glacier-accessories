@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://glacier-accessories-8sd.pages.dev/sitemap.xml
